@@ -1,0 +1,75 @@
+dataset,from,to,posterior_probability,bayes_factor,bf_is_lower_bound,transition_rate,support
+APMV-1 class I 1.2,East Asia,Europe,1.0000,7685.0876,yes,1.7665,decisive
+APMV-1 class I 1.2,North America,East Asia,1.0000,7685.0876,yes,1.7661,decisive
+APMV-1 class I 1.2,East Asia,Africa,0.9950,850.1035,no,0.9061,decisive
+APMV-1 class I 1.2,East Asia,Southeast Asia,0.9528,86.1935,no,0.6884,strong
+APMV-1 class I 1.2,East Asia,Central Asia,0.6868,9.3641,no,0.6447,substantial
+APMV-1 class I 1.2,Europe,Central Asia,0.1788,0.9295,no,0.9418,none
+APMV-1 class I 1.2,Africa,Central Asia,0.1555,0.7860,no,0.9513,none
+APMV-1 class I 1.2,Southeast Asia,Central Asia,0.1177,0.5696,no,0.9517,none
+APMV-1 class I 1.2,North America,Southeast Asia,0.1011,0.4800,no,0.9440,none
+APMV-1 class I 1.2,Europe,East Asia,0.0988,0.4683,no,0.9497,none
+APMV-1 class I 1.2,Europe,Southeast Asia,0.0655,0.2993,no,0.9294,none
+APMV-1 class I 1.2,Africa,Southeast Asia,0.0650,0.2966,no,0.9691,none
+APMV-1 class I 1.2,Central Asia,Africa,0.0611,0.2777,no,0.9621,none
+APMV-1 class I 1.2,Central Asia,Europe,0.0583,0.2643,no,0.9624,none
+APMV-1 class I 1.2,Central Asia,Southeast Asia,0.0572,0.2590,no,0.9690,none
+APMV-1 class I 1.2,Southeast Asia,East Asia,0.0566,0.2563,no,0.9815,none
+APMV-1 class I 1.2,Southeast Asia,Africa,0.0550,0.2483,no,0.9785,none
+APMV-1 class I 1.2,Europe,Africa,0.0527,0.2378,no,0.9689,none
+APMV-1 class I 1.2,Africa,East Asia,0.0522,0.2351,no,0.9833,none
+APMV-1 class I 1.2,Southeast Asia,North America,0.0489,0.2193,no,0.9429,none
+APMV-1 class I 1.2,Central Asia,East Asia,0.0483,0.2167,no,0.9699,none
+APMV-1 class I 1.2,Africa,North America,0.0478,0.2141,no,1.0225,none
+APMV-1 class I 1.2,Central Asia,North America,0.0466,0.2089,no,0.9594,none
+APMV-1 class I 1.2,Africa,Europe,0.0461,0.2063,no,0.9649,none
+APMV-1 class I 1.2,Southeast Asia,Europe,0.0455,0.2037,no,0.9518,none
+APMV-1 class I 1.2,Europe,North America,0.0372,0.1650,no,0.9488,none
+APMV-1 class I 1.2,East Asia,North America,0.0239,0.1044,no,0.9774,none
+APMV-1 class I 1.2,North America,Europe,0.0239,0.1044,no,1.0181,none
+APMV-1 class I 1.2,North America,Central Asia,0.0200,0.0871,no,1.0495,none
+APMV-1 class I 1.2,North America,Africa,0.0139,0.0601,no,0.9903,none
+APMV-1 class II I.2,East Asia,Europe,1.0000,5870.7588,yes,2.0985,decisive
+APMV-1 class II I.2,Europe,East Asia,0.9428,53.7678,no,1.3773,strong
+APMV-1 class II I.2,Europe,Oceania,0.8934,27.3323,no,0.7356,strong
+APMV-1 class II I.2,Europe,Africa,0.8529,18.9046,no,0.9715,strong
+APMV-1 class II I.2,Europe,Southeast Asia,0.7607,10.3673,no,0.7450,strong
+APMV-1 class II I.2,East Asia,Africa,0.3531,1.7805,no,0.8160,none
+APMV-1 class II I.2,East Asia,Southeast Asia,0.2177,0.9074,no,0.8522,none
+APMV-1 class II I.2,Africa,Southeast Asia,0.1133,0.4166,no,0.9663,none
+APMV-1 class II I.2,Africa,Oceania,0.1049,0.3824,no,1.0435,none
+APMV-1 class II I.2,Southeast Asia,Oceania,0.0955,0.3444,no,1.0027,none
+APMV-1 class II I.2,Oceania,Southeast Asia,0.0894,0.3202,no,1.0097,none
+APMV-1 class II I.2,Africa,Europe,0.0833,0.2963,no,1.0007,none
+APMV-1 class II I.2,Africa,East Asia,0.0827,0.2942,no,0.9696,none
+APMV-1 class II I.2,Oceania,East Asia,0.0727,0.2558,no,0.9795,none
+APMV-1 class II I.2,Southeast Asia,East Asia,0.0677,0.2370,no,1.0182,none
+APMV-1 class II I.2,Southeast Asia,Europe,0.0639,0.2225,no,1.0166,none
+APMV-1 class II I.2,East Asia,Oceania,0.0627,0.2183,no,0.9738,none
+APMV-1 class II I.2,Oceania,Africa,0.0611,0.2122,no,0.9938,none
+APMV-1 class II I.2,Southeast Asia,Africa,0.0600,0.2081,no,1.0630,none
+APMV-1 class II I.2,Oceania,Europe,0.0577,0.1999,no,1.0270,none
+APMV-4,East Asia,Europe,1.0000,4048.6702,yes,0.6433,decisive
+APMV-4,Europe,East Asia,1.0000,4048.6702,yes,2.5153,decisive
+APMV-4,Europe,Africa,0.9706,74.1832,no,0.5793,strong
+APMV-4,North America,Europe,0.6208,3.6818,no,0.6900,substantial
+APMV-4,North America,East Asia,0.4931,2.1877,no,0.7825,none
+APMV-4,Africa,North America,0.0816,0.1999,no,0.9305,none
+APMV-4,Africa,Europe,0.0750,0.1823,no,0.9384,none
+APMV-4,Africa,East Asia,0.0700,0.1692,no,0.9473,none
+APMV-4,East Asia,Africa,0.0639,0.1534,no,0.9417,none
+APMV-4,Europe,North America,0.0622,0.1492,no,0.9694,none
+APMV-4,East Asia,North America,0.0444,0.1046,no,0.9448,none
+APMV-4,North America,Africa,0.0428,0.1005,no,0.9590,none
+APMV-6,East Asia,Europe,0.9950,447.8529,no,1.2123,decisive
+APMV-6,East Asia,Central Asia,0.9606,54.8059,no,0.8355,strong
+APMV-6,East Asia,North America,0.9162,24.5780,no,1.1483,strong
+APMV-6,Europe,North America,0.2165,0.6217,no,0.9271,none
+APMV-6,Central Asia,North America,0.1960,0.5483,no,0.9642,none
+APMV-6,North America,East Asia,0.1788,0.4897,no,0.9137,none
+APMV-6,Central Asia,East Asia,0.1694,0.4586,no,0.9610,none
+APMV-6,Central Asia,Europe,0.1549,0.4123,no,0.9777,none
+APMV-6,Europe,Central Asia,0.1544,0.4106,no,0.9769,none
+APMV-6,Europe,East Asia,0.1527,0.4053,no,0.9892,none
+APMV-6,North America,Central Asia,0.1277,0.3293,no,0.9399,none
+APMV-6,North America,Europe,0.1149,0.2921,no,0.9334,none
